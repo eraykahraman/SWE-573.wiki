@@ -1,4 +1,4 @@
-== Week 1: Git Version Management Study ==
+#  Week 1 (23-09-2024 / 26-09-2024)
 
 I studied Git version management system with the recommended lecture ''Git for Ages 4 and Up''. – 1.5 hours
 
