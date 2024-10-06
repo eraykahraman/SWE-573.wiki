@@ -7,3 +7,6 @@ I studied about Git commands using free sources. – 1 hour
 I set up my GitHub repository. – 1 hour
 
 #  Week 2 (30-09-2024 / 06-10-2024)
+
+I trained git and wik markdown language - 2 hours 
+I started training HTML and CSS - 1.5 hour
