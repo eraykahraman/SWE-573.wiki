@@ -1,7 +1,9 @@
-#  Week 1 (23-09-2024 / 26-09-2024)
+#  Week 1 (23-09-2024 / 29-09-2024)
 
 I studied Git version management system with the recommended lecture ''Git for Ages 4 and Up''. – 1.5 hours
 
 I studied about Git commands using free sources. – 1 hour
 
 I set up my GitHub repository. – 1 hour
+
+#  Week 2 (30-09-2024 / 06-10-2024)
