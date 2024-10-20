@@ -49,8 +49,11 @@ Eray clicked sign up
 Eray choose a user name and a password and creates an account. 
 
 Eray go back to main page and selects log in 
+
+
 Eray logged in. 
 
+![image](https://github.com/user-attachments/assets/a50a5bad-c68c-424c-b772-29ff1fb54f88)
 
 
 
