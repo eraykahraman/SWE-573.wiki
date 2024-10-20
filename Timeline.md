@@ -20,6 +20,7 @@ Train with djangogirls tutorial 3 hours.
 #  Week 4(15-10-2024 / 21-10-2024)
 
 Mockup design 2 hours.
+
 Practice django 3 hours.
 
 
