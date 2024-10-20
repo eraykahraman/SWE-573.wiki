@@ -10,3 +10,12 @@ I set up my GitHub repository. – 1 hour
 
 I trained git and wik markdown language - 2 hours 
 I started training HTML and CSS - 1.5 hour
+
+
+#  Week 3(07-10-2024 / 14-10-2024)
+
+Train with djangogirls tutorial 3 hours.
+
+
+
+
