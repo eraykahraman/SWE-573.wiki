@@ -30,7 +30,7 @@ Project requires designing a web site where users can post about objects that th
 
 ## Tags 
 
-*  Users can search for objects based on key words, tags, materials 
+*  Users can search for objects based on key words, semantic properties.
 *  Tags will be teken from wiki data 
 
 
