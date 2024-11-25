@@ -16,7 +16,6 @@ Project requires designing a web site where users can post about objects that th
 * Text & language
 * Shape
 * Weight
-* Size
 
 ## Users
 
