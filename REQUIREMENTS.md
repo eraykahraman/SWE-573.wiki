@@ -1,36 +1,20 @@
-
-# PROJECT OVERVIEW
-
-Project requires designing a web site where users can post about objects that they want to identify. Other users can comment to the posts to help identify the object.
-
-## POST requirements
-*  Registered users can create posts 
-*  Un registered users can view posts but can not comment 
-*  posts should allow post owner to add 10 images
-*  Users must be able to edit their posts
-*  Post must have specific attiributes that we use WIKI DATA for that. Also post have basic attributes such as material, size etc...
-
-### Basic Attributes
-* Material
-* Size
-* Text & language
-* Shape
-* Weight
-
-## Users
-
-* Users can create accounts with register page 
-* Users can log in, log out 
-
-## Comments 
-*  Registered users able to comment on posts 
-* Comments can contain text, links and images 
-* Users can vote comments
-
-## Tags 
-
-*  Users can search for objects based on key words, semantic properties.
-*  Tags will be teken from wiki data 
-
-
-
+| **Feature**     | **Old Requirements**                                                                                                     | **Revised Requirements** |
+|------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------|
+| **Posts**        | - Registered users can create posts                                                                                     |                           |
+|                  | - Unregistered users can view posts but cannot comment                                                                 |                           |
+|                  | - Posts should allow post owners to add 10 images                                                                       |                           |
+|                  | - Users must be able to edit their posts                                                                                |                           |
+|                  | - Posts must have specific attributes sourced from Wikidata (e.g., material, size, etc.)                               |                           |
+|                  | - **Basic Attributes**:                                                                                                |                           |
+|                  |   - Material                                                                                                           |                           |
+|                  |   - Size                                                                                                               |                           |
+|                  |   - Text & Language                                                                                                    |                           |
+|                  |   - Shape                                                                                                              |                           |
+|                  |   - Weight                                                                                                             |                           |
+| **Users**        | - Users can create accounts with a registration page                                                                   |                           |
+|                  | - Users can log in and log out                                                                                         |                           |
+| **Comments**     | - Registered users can comment on posts                                                                                |                           |
+|                  | - Comments can contain text, links, and images                                                                         |                           |
+|                  | - Users can vote on comments                                                                                           |                           |
+| **Tags**         | - Users can search for objects based on keywords and semantic properties                                               |                           |
+|                  | - Tags will be taken from Wikidata                                                                                     |                           |
