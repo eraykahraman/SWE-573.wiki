@@ -5,7 +5,7 @@
 *  Users must be able to edit their posts
 *  Post must have specific attiributes that we use WIKI DATA for that. Also post have basic attributes such as material, size etc...
 
-### Basic Attributes
+## Basic Attributes
 * Material
 * Size
 * Text & language
