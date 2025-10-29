@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Function | Conjunctions / Linkers | Example
 -- | -- | --
 Addition | and, also, besides, furthermore, moreover, in addition, as well as | He speaks English and German.
@@ -17,6 +15,3 @@ Reasoning / Explanation | because, since, as, for, seeing that | She left since 
 Conclusion / Summary | therefore, in conclusion, overall, to sum up, in summary, all in all, thus | To sum up, the test was successful.
 Transition / Sequencing | first, then, next, finally, afterwards, meanwhile | First we ate, then we left.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
